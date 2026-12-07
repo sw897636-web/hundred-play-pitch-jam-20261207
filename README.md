@@ -9,11 +9,11 @@ Entry for the [make.fun](https://make.fun) bounty "The Hundred-Play Pitch Jam": 
 ## The pitch
 
 > Paper Crane Post
-> You fold paper cranes that carry letters across a river between two villages that stopped speaking to each other.
-> Pick a letter, fold its crane in three moves, and launch it into a shifting wind before the ink dries.
-> Every letter is a new plea, every wind a new route, and both villages remember what you delivered and what you dropped.
+> You're the last courier folding paper cranes to carry letters across the river that split two villages into an eighty-year silence.
+> Draw a letter, fold its crane in three fixed moves before the ink dries, then tip it into one of three wind lanes and watch it glide, swerve, or dunk.
+> Each letter is drawn from a shuffled deck of grudges and apologies, the wind lanes reshuffle every flight, and a trust meter remembers every crane that landed or sank, unlocking or sealing off letters on your next run.
 
-353 characters, 64 words, exactly four lines (Name / Hook / Core loop / Why replay).
+518 characters, 92 words, exactly four lines (Name / Hook / Core loop / Why replay).
 
 ## How it works
 
